@@ -8,7 +8,7 @@ Slimefun Server Essentials, or SSE, is a server-side plugin used to provide info
 
 # Usage
 SSE can be used to export all of the Slimefun Items & Recipes for said Items through it's commands
-For a detailed walk through see: <insert_export_page>
+For a detailed walk through see: [Exporting](https://github.com/JustAHuman-xD/SlimefunServerEssentials/wiki/Exporting)
 
 # Configuration
 SSE's `config.yml` comes equipped with options to enable or disable all of SSE's functionality! <br> <br>
